@@ -15,15 +15,25 @@
 <body>
   <canvas id="network" aria-hidden="true"></canvas>
 
-  <header class="hero">
+  <nav class="menu" aria-label="Main">
+    <a class="home" href="#top">Rupa K</a>
+    <a href="#about">About</a>
+    <a href="#why">Why me</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero" id="top">
     <div>
       <p class="greeting">Hello, <span id="greeting">Welcome!!</span></p>
       <h1 aria-label="It's Rupa Kasarla">It's <span id="name">Rupa Kasarla</span></h1>
-      <p class="tagline">I build backends and AI-powered apps with Python.</p>
-      <nav aria-label="Main">
-        <a class="nes-btn is-primary" href="#projects">Projects</a>
-        <a class="nes-btn" href="#contact">Contact</a>
-      </nav>
+      <p class="role">Python backend developer</p>
+      <p class="tagline">I build backends and AI-powered apps with Python and FastAPI, from the database design to the tested, deployed API.</p>
+      <div class="actions">
+        <a class="nes-btn is-primary" href="#projects">See my projects</a>
+        <a class="nes-btn" href="#contact">Contact me</a>
+      </div>
     </div>
   </header>
 
@@ -34,6 +44,30 @@
         <h2 class="title">About me</h2>
         <p>I'm a 2026 Computer Science graduate from Kakatiya Institute of Technology and Science, Warangal, and I enjoy the part of an app you don't see: the APIs, the database and the rules that keep them honest.</p>
         <p>I mostly work with Python and FastAPI. Lately I've been building AI tools too, including an agent that explains unfamiliar codebases. I'm looking for my first developer role.</p>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>B.Tech in Computer Science, 2026</dd></div>
+          <div><dt>CGPA</dt><dd>8.62 / 10</dd></div>
+          <div><dt>Focus</dt><dd>Backend and AI applications</dd></div>
+          <div><dt>Open to</dt><dd>Entry-level developer roles</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="why">
+      <h2>Why hire me?</h2>
+      <div class="reasons">
+        <div>
+          <h3>I build whole systems</h3>
+          <p>My insurance project covers the full life of a claim: the database, the API, the React app and the deployment.</p>
+        </div>
+        <div>
+          <h3>I test what I write</h3>
+          <p>My two main projects have Pytest suites that cover bad input and edge cases as well as the normal path.</p>
+        </div>
+        <div>
+          <h3>I'm careful with AI</h3>
+          <p>RepoGuide checks the model's answers against the real code and flags what it can't confirm.</p>
+        </div>
       </div>
     </section>
 
@@ -55,6 +89,7 @@
 
         <article class="nes-container is-dark">
           <h3>Vehicle Insurance Claims</h3>
+          <p class="status">Deployed</p>
           <p>Takes a motor claim from filing to payment. Customers upload photos of the damage and meet a surveyor on a video call, officers approve or reject the claim, and finance pays it.</p>
           <ul>
             <li>Seven user roles, with permissions enforced by the API</li>
@@ -70,6 +105,7 @@
 
         <article class="nes-container is-dark">
           <h3>RepoGuide</h3>
+          <p class="status">Deployed, still adding features</p>
           <p>An AI agent that explains software projects. Give it a public Git URL and ask questions; it answers with the files and line numbers it relied on.</p>
           <ul>
             <li>Checks its own citations and flags anything it can't find in the code</li>
@@ -85,6 +121,7 @@
 
         <article class="nes-container is-dark">
           <h3>Diabetes Risk Prediction</h3>
+          <p class="status">Completed</p>
           <p>A web app that estimates diabetes risk from health survey answers and shows which factors drove the result.</p>
           <ul>
             <li>Combines Logistic Regression and XGBoost by soft voting</li>
