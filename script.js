@@ -19,29 +19,6 @@ words.forEach((word, w) => {
   nameEl.append(group);
 });
 
-// Journey tabs: click, or use the arrow keys
-const tabs = [...document.querySelectorAll('[role="tab"]')];
-function select(tab) {
-  tabs.forEach(t => {
-    const on = t === tab;
-    t.setAttribute("aria-selected", on);
-    t.tabIndex = on ? 0 : -1;
-    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-  });
-}
-tabs.forEach((tab, i) => {
-  tab.addEventListener("click", () => select(tab));
-  tab.addEventListener("keydown", e => {
-    const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-    if (!step) return;
-    e.preventDefault();
-    const next = tabs[(i + step + tabs.length) % tabs.length];
-    select(next);
-    next.focus();
-  });
-});
-select(tabs.find(t => t.getAttribute("aria-selected") === "true"));
-
 // Drifting network of dots behind the page
 const net = document.getElementById("network");
 const ctx = net.getContext("2d");
