@@ -59,9 +59,9 @@ section { padding: 72px 0; }
 .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .projects article { display: flex; flex-direction: column; }
 .projects article:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.projects ul { margin: 0 0 16px; padding-left: 24px; list-style: square; }
-.projects li { margin-bottom: 6px; }
-.projects li::marker { color: var(--accent); }
+.projects ul, #training ul { margin: 0 0 16px; padding-left: 24px; list-style: square; }
+.projects li, #training li { margin-bottom: 6px; }
+.projects li::marker, #training li::marker { color: var(--accent); }
 .tech { color: var(--muted); margin-top: auto; }
 .links { display: flex; flex-wrap: wrap; gap: 20px; margin: 4px; }
 
